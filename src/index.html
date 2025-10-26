@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión Empresarial</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Barra de navegación superior -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <i class="fas fa-briefcase"></i>
+            <span>Mi Negocio</span>
+        </div>
+        <ul class="nav-menu">
+            <li class="nav-item active" data-page="dashboard">
+                <i class="fas fa-home"></i> Dashboard
+            </li>
+            <li class="nav-item" data-page="customers">
+                <i class="fas fa-users"></i> Clientes
+            </li>
+            <li class="nav-item" data-page="products">
+                <i class="fas fa-box"></i> Productos
+            </li>
+            <li class="nav-item" data-page="purchases">
+                <i class="fas fa-shopping-cart"></i> Compras
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Contenedor principal -->
+    <div class="container">
+        <div id="app"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
